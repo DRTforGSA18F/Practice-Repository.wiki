@@ -2,6 +2,8 @@ The DRT 18F Team Journey: Developing the Food Recall Gateway Prototype
 
 Follow our journey:
 
+Internal Assessment (insert image of Next Steps slide)
+
 [Doodle Team Schedule](http://doodle.com/w2vnui89k6eg4f4f#table)
 
 [Trello Board](https://trello.com/b/EYVRDkpN/drtfor18fchallenge)
