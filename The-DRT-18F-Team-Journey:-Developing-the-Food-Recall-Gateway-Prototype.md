@@ -3,7 +3,9 @@ The DRT 18F Team Journey: Developing the Food Recall Gateway Prototype
 Follow our journey:
 
 [Doodle Team Schedule](http://doodle.com/w2vnui89k6eg4f4f#table)
+
 [Trello Board](https://trello.com/b/EYVRDkpN/drtfor18fchallenge)
+
 [Slack ](https://drtforgsa18f.slack.com/messages)
 
 Channels: #Build - May 2015
