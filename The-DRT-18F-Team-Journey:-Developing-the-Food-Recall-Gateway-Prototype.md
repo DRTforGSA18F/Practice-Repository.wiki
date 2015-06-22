@@ -2,7 +2,7 @@ The DRT 18F Team Journey: Developing the Food Recall Gateway Prototype
 
 Follow our journey:
 
-Internal Assessment 
+****Internal Assessment ****
 The DRT 18F Team began work reviewing the requisition, assessing OpenFDA datasets and their feasibility with developing and designing a user-friendly tool.
 
 (insert image of Next Steps slide)
