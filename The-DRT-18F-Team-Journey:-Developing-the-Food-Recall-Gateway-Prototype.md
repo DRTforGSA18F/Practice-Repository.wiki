@@ -7,8 +7,6 @@ The DRT 18F Team began work reviewing the requisition, assessing OpenFDA dataset
 
 (insert image of Next Steps slide)
 
-
-
 [Trello Board](https://trello.com/b/EYVRDkpN/drtfor18fchallenge)
 
 [Slack ](https://drtforgsa18f.slack.com/messages)
