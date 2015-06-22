@@ -1,2 +1,1 @@
-
-![Next Steps](https://sites.google.com/site/drt18fsite/home/artifacts/Next%20Steps%20DRT18F%20Meeting%20Slide.PNG?attredirects=0)
+The DRT 18F Team Journey: Developing the Food Recall Gateway Prototype
