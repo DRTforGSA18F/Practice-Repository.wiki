@@ -1,4 +1,4 @@
-![Pic](U:\Test Link)The DRT 18F Team Journey: Developing the Food Recall Gateway Prototype
+![pic2](https://dashboard.heroku.com/apps/foodrecallgateway/deploy/github)![Pic](U:\Test Link)The DRT 18F Team Journey: Developing the Food Recall Gateway Prototype
 
 Follow our journey:
 
