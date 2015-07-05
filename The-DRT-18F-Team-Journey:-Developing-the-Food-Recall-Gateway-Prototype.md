@@ -1,4 +1,4 @@
-The DRT 18F Team Journey: Developing the Food Recall Gateway Prototype
+![Pic](U:\Test Link)The DRT 18F Team Journey: Developing the Food Recall Gateway Prototype
 
 Follow our journey:
 
